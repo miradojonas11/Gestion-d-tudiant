@@ -1,0 +1,42 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-image: url('../images/background/rm251-mind-15-g.jpg');
+    background-size: cover;         
+    background-position: center;    
+    background-repeat: no-repeat;  
+}
+
+.container{
+    background: rgba(196, 196, 196, 0.5);
+    width: 300px;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+h2{
+    cursor: default;
+    display: flex;
+    justify-content: center;
+    color: rgb(221, 221, 221);
+}
+.container a{
+    padding: 5px 20px;
+    text-decoration: none;
+    color: black;
+    background-color: #2200ff;
+    border-radius: .5em;
+    transition: all 0.2s ease;
+}
+.container a:hover{
+    background-color: #320089;
+}

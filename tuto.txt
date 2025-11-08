@@ -1,0 +1,4 @@
+Email pour admin : admin@gmail.com
+Mdp : admin
+
+C'est à partir de ce login que vous pourrez utiliser le projet, créer des utilisateurs(élève, prof et admin) et utiliser le projet.
